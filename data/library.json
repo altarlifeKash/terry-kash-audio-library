@@ -3001,6 +3001,30 @@
       "bandcampUrl": "https://terrykash.bandcamp.com/track/music-in-her-wings",
       "featured": false,
       "reviewFlags": []
+    },
+    {
+      "id": "saat-air-sampai-ke-sawah",
+      "title": "Saat Air Sampai ke Sawah",
+      "type": "song",
+      "language": "Bahasa Indonesia",
+      "releaseDate": "2026-11-28",
+      "description": "Bahasa Indonesia Saat Air Sampai ke Sawah bercerita tentang seorang petani yang berdoa agar air kembali mengalir ke sawahnya. Ketika seorang tetangga melihatnya menggali seorang diri, ia turun ke saluran untuk membantu, meski sawahnya sendiri masih cukup air. Satu per satu, tetangga yang lain ikut bekerja. Saat panen tiba, petani itu membawa sekarung beras pertamanya untuk berterima kasih. Di rumah sahabatnya, ia me…",
+      "artwork": "https://f4.bcbits.com/img/a1974340265_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/saat-air-sampai-ke-sawah",
+      "featured": false,
+      "reviewFlags": []
+    },
+    {
+      "id": "wings-with-a-new-song",
+      "title": "Wings With A New Song",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-11-28",
+      "description": "Wings With A New Song A caterpillar has no comprehension of the beauty of the life hidden within it. Once confined to the earth, it enters a chrysalis where an extraordinary transformation takes place. What once could only crawl now has wings to soar! Wings With A New Song* captures this beautiful picture of our spiritual transformation in Christ. We have not been called merely to improve our earthly existence but t…",
+      "artwork": "https://f4.bcbits.com/img/a2634973558_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/wings-with-a-new-song",
+      "featured": false,
+      "reviewFlags": []
     }
   ]
 }
