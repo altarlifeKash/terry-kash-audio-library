@@ -3025,6 +3025,30 @@
       "bandcampUrl": "https://terrykash.bandcamp.com/track/wings-with-a-new-song",
       "featured": false,
       "reviewFlags": []
+    },
+    {
+      "id": "god-himself",
+      "title": "God Himself",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-11-29",
+      "description": "\"God Himself\"",
+      "artwork": "https://f4.bcbits.com/img/a1742205348_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/god-himself",
+      "featured": false,
+      "reviewFlags": []
+    },
+    {
+      "id": "god-himself-will-provide",
+      "title": "اللَّهُ نَفْسُهُ سَيُدَبِّرُ God Himself Will Provide",
+      "type": "song",
+      "language": "Urdu",
+      "releaseDate": "2026-11-29",
+      "description": "اللَّهُ نَفْسُهُ سَيُدَبِّرُ God Himself Will Provide",
+      "artwork": "https://f4.bcbits.com/img/a2693087457_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/god-himself-will-provide",
+      "featured": false,
+      "reviewFlags": []
     }
   ]
 }
