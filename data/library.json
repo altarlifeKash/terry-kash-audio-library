@@ -3061,6 +3061,18 @@
       "bandcampUrl": "https://terrykash.bandcamp.com/track/--9",
       "featured": false,
       "reviewFlags": []
+    },
+    {
+      "id": "heavens-compass",
+      "title": "Heaven's Compass",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-12-01",
+      "description": "Heaven's Compass",
+      "artwork": "https://f4.bcbits.com/img/a2056827793_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/heavens-compass",
+      "featured": false,
+      "reviewFlags": []
     }
   ]
 }
