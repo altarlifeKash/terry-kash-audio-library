@@ -3073,6 +3073,30 @@
       "bandcampUrl": "https://terrykash.bandcamp.com/track/heavens-compass",
       "featured": false,
       "reviewFlags": []
+    },
+    {
+      "id": "y-b-i-ch-y-b-izi-one-cup-of-tea-one-lifetime",
+      "title": "一杯茶，辈子 Yì Bēi Chá, Yí Bèizi  One Cup of Tea, One Lifetime",
+      "type": "song",
+      "language": "Chinese",
+      "releaseDate": "2026-12-04",
+      "description": "## 一杯茶，一辈子 — One Cup of Tea, One Lifetime",
+      "artwork": "https://f4.bcbits.com/img/a3540640251_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/y-b-i-ch-y-b-izi-one-cup-of-tea-one-lifetime",
+      "featured": false,
+      "reviewFlags": []
+    },
+    {
+      "id": "from-glory-to-glory",
+      "title": "From Glory To Glory",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-12-04",
+      "description": "From Glory to Glory",
+      "artwork": "https://f4.bcbits.com/img/a3054725967_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/from-glory-to-glory",
+      "featured": false,
+      "reviewFlags": []
     }
   ]
 }
