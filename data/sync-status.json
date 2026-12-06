@@ -1,8 +1,13 @@
 {
-  "lastSync": "2026-12-05T23:14:46.669Z",
-  "catalogReleaseCount": 248,
-  "libraryReleaseCount": 249,
-  "newReleaseCount": 0,
-  "imported": [],
+  "lastSync": "2026-12-06T23:20:15.829Z",
+  "catalogReleaseCount": 249,
+  "libraryReleaseCount": 250,
+  "newReleaseCount": 1,
+  "imported": [
+    {
+      "title": "BONG-O-LOGY",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/bong-o-logy"
+    }
+  ],
   "outcome": "success"
 }

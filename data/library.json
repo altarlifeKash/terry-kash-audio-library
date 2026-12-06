@@ -3097,6 +3097,18 @@
       "bandcampUrl": "https://terrykash.bandcamp.com/track/from-glory-to-glory",
       "featured": false,
       "reviewFlags": []
+    },
+    {
+      "id": "bong-o-logy",
+      "title": "BONG-O-LOGY",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-12-06",
+      "description": "**Bong-o-logy — Terry Kashian**",
+      "artwork": "https://f4.bcbits.com/img/a1375627499_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/bong-o-logy",
+      "featured": false,
+      "reviewFlags": []
     }
   ]
 }
