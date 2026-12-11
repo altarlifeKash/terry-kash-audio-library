@@ -3109,6 +3109,18 @@
       "bandcampUrl": "https://terrykash.bandcamp.com/track/bong-o-logy",
       "featured": false,
       "reviewFlags": []
+    },
+    {
+      "id": "no-more-blue-christmas",
+      "title": "No More Blue Christmas",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-12-10",
+      "description": "No More Blue Christmas",
+      "artwork": "https://f4.bcbits.com/img/a0422332023_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/no-more-blue-christmas",
+      "featured": false,
+      "reviewFlags": []
     }
   ]
 }
