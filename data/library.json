@@ -3121,6 +3121,20 @@
       "bandcampUrl": "https://terrykash.bandcamp.com/track/no-more-blue-christmas",
       "featured": false,
       "reviewFlags": []
+    },
+    {
+      "id": "christmas-in-miami",
+      "title": "Christmas in Miami",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-12-11",
+      "description": "",
+      "artwork": "https://f4.bcbits.com/img/a3904820507_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/christmas-in-miami",
+      "featured": false,
+      "reviewFlags": [
+        "description"
+      ]
     }
   ]
 }
