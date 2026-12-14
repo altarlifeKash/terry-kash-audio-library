@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stories | Kingdom Komics | The Terry Kashian Library</title>
+  <meta name="description" content="Explore Kingdom Komics by Terry Kashian, an illustrated journey through Revelation from a fulfilled perspective. Explore Issues One through Six, including Laodicea and Christ’s invitation to open the door." />
+  <link rel="canonical" href="https://terrykashlibrary.com/stories.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kingdom Komics — Laodicea: I Stand at the Door and Knock" />
+  <meta property="og:description" content="A mason who helped rebuild Laodicea hears Christ’s letter to the assembly in Revelation 3:14–22." />
+  <meta property="og:url" content="https://terrykashlibrary.com/stories.html" />
+  <meta property="og:image" content="https://terrykashlibrary.com/kingdom-komics/issue-6-cover.jpg" />
+  <meta property="og:image:alt" content="Kingdom Komics Issue Six: Laodicea — I Stand at the Door and Knock, by Terry Kashian" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .stories-page { --wine: #621f39; --deep-wine: #321226; --story-gold: #e6c575; --story-ivory: #fff8e8; }
+    .stories-page .site-header { gap: 20px; }
+    .stories-page .brand { white-space: normal; }
+    .stories-main { width: min(calc(100% - 3rem), 1100px); margin: 0 auto; padding-bottom: 64px; }
+    .stories-intro { max-width: 780px; margin: 0 auto; padding: 46px 0 32px; text-align: center; }
+    .stories-intro .eyebrow { margin: 0; }
+    .stories-intro h1 { color: var(--wine); font-size: clamp(2.8rem, 6vw, 4rem); line-height: 1.12; margin: 8px 0 16px; }
+    .stories-intro p:last-child { max-width: 600px; margin: 0 auto; font-size: 1.12rem; }
+    .issue-navigation { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; margin: 0 0 32px; color: var(--wine); font: 700 .95rem/1.5 Arial, Helvetica, sans-serif; }
+    .issue-navigation a { text-underline-offset: 4px; }
+    .series-card.latest-issue { background: linear-gradient(135deg, #17365c, #182b4c 48%, #321226); }
+    .latest-issue .series-copy h2 { font-size: clamp(2rem, 4vw, 3rem); }
+    .issue-separator { margin-top: 60px; }
+    .release-note { margin-top: 22px; padding-top: 18px; border-top: 1px solid #e6c57566; }
+    .series-card { padding: clamp(24px, 4vw, 44px); border: 3px double var(--story-gold); border-radius: 18px; background: linear-gradient(135deg, #792843, var(--wine) 45%, var(--deep-wine)); color: var(--story-ivory); box-shadow: 0 18px 42px #37152b26; }
+    .series-layout { display: grid; grid-template-columns: minmax(260px, 0.84fr) minmax(0, 1.16fr); gap: clamp(28px, 4vw, 48px); align-items: start; }
+    .issue-cover { margin: 0; }
+    .issue-cover img { width: 100%; height: auto; border: 1px solid var(--story-gold); box-shadow: 0 12px 30px #14061866; }
+    .series-copy .eyebrow { color: var(--story-gold); font-size: .78rem; letter-spacing: .12em; margin: 0 0 8px; }
+    .series-copy h2 { color: var(--story-gold); font-size: clamp(2.1rem, 4.5vw, 3.4rem); line-height: 1.08; margin: 0 0 7px; }
+    .series-subtitle { margin: 0; font-size: clamp(1.2rem, 2.5vw, 1.55rem); }
+    .series-byline { color: #f0dbb5; margin: 8px 0 20px; }
+    .series-copy p { line-height: 1.7; }
+    .issue-details { margin: 22px 0 0; padding-top: 21px; border-top: 1px solid #e6c57566; }
+    .issue-details h3 { color: var(--story-gold); font-size: 1.65rem; margin: 0 0 10px; }
+    .issue-details p { margin: 0 0 15px; }
+    .format-line { color: #f6dfaf; font-family: Arial, Helvetica, sans-serif; font-size: .88rem; }
+    .story-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .story-button { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 12px 20px; border: 1px solid var(--story-gold); border-radius: 7px; font: 700 .95rem/1.4 Arial, Helvetica, sans-serif; text-decoration: none; text-align: center; }
+    .story-button.buy { background: linear-gradient(#f2da94, #d8b258); color: #361326; }
+    .story-button.preview-link { color: var(--story-ivory); background: #ffffff08; }
+    .story-button:hover { filter: brightness(1.09); text-decoration: underline; text-underline-offset: 3px; }
+    .series-card a:focus-visible { outline-color: #fff8e8; }
+    .purchase-note { font: .84rem/1.6 Arial, Helvetica, sans-serif; color: #f2dec2; margin: 14px 0 0; }
+    .series-promise { margin-top: 30px; padding-top: 23px; border-top: 1px solid #e6c57566; }
+    .series-promise h3 { font-size: 1.5rem; color: var(--story-gold); margin: 0 0 10px; }
+    .series-promise p { margin: 0; line-height: 1.75; }
+    .comic-preview { padding-top: 52px; scroll-margin-top: 24px; }
+    .comic-preview h2 { color: var(--wine); font-size: clamp(2rem, 4vw, 2.7rem); margin: 0 0 10px; }
+    .preview-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 25px; }
+    .preview-heading p { margin: 0; }
+    .preview-download { color: var(--wine); font: 700 .9rem/1.6 Arial, Helvetica, sans-serif; text-underline-offset: 4px; }
+    .preview-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; }
+    .preview-page { margin: 0; padding: 10px; border: 1px solid #ba9853; border-radius: 8px; background: #fffcf6; box-shadow: 0 8px 24px #39122c12; }
+    .preview-page a { display: block; }
+    .preview-page img { width: 100%; height: auto; }
+    .preview-page figcaption { padding: 12px 4px 4px; text-align: center; color: var(--wine); font: 700 .9rem/1.5 Arial, Helvetica, sans-serif; }
+    .preview-footer { margin: 26px 0 0; text-align: center; }
+    .preview-footer .buy { background: var(--wine); border-color: var(--wine); color: #fff8e8; }
+    @media (max-width: 800px) {
+      .series-layout { grid-template-columns: 1fr; }
+      .issue-cover { width: min(100%, 370px); margin: 0 auto; }
+      .series-copy { max-width: 580px; margin: 0 auto; }
+    }
+    @media (max-width: 560px) {
+      .stories-page .site-header { flex-direction: column; justify-content: center; padding-block: 16px; gap: 12px; }
+      .stories-main { width: min(calc(100% - 1.5rem), 1100px); }
+      .stories-intro { padding-top: 34px; }
+      .series-card { padding: 21px 18px; }
+      .preview-grid { grid-template-columns: 1fr; }
+      .story-actions { flex-direction: column; }
+      .story-button { width: 100%; }
+      .comic-preview { padding-top: 38px; }
+    }
+  </style>
+<style>
+body.komics-gallery{background:#281728;color:#fff2dc}.komics-gallery .stories-main{max-width:1260px;margin:auto;padding:20px 24px 36px}.komics-gallery .stories-intro{padding:12px 0 20px;margin:0 auto;text-align:center}.komics-gallery .stories-intro h1{color:#efd18d;font:600 clamp(32px,4vw,56px)/1.1 Baskerville,Georgia,serif;margin:8px 0}.komics-gallery .stories-intro p{color:#e7d5be}.kg-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 20px}.kg-button{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 13px;border:1px solid #c9a568;border-radius:5px;background:#43283e;color:#f6d99b;text-decoration:none;font:600 14px/1.25 Georgia,serif;text-align:center;cursor:pointer}.kg-button:hover,.kg-button:focus-visible{background:#60405a;box-shadow:0 0 13px #d8ad6655}.kg-buy{background:linear-gradient(135deg,#efd59b,#bf9855);color:#30172b}.kg-buy:hover{background:#f1d599;color:#30172b}.kg-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}.kg-card{min-width:0;text-align:center;padding:12px 8px;border:1px solid #9b794d;border-radius:8px;background:linear-gradient(145deg,#40283d,#29182c);box-shadow:0 6px 15px #0004;display:flex;flex-direction:column;align-items:stretch;gap:8px}.kg-cover{border:0;background:none;padding:0;cursor:pointer;width:100%}.kg-cover img{width:100%;height:clamp(145px,29vh,255px);object-fit:contain;display:block;filter:drop-shadow(0 5px 6px #0008)}.kg-cover:hover img{filter:drop-shadow(0 0 8px #e5be73aa)}.kg-card h2{font:600 17px/1.25 Baskerville,Georgia,serif;color:#f2d393;margin:0;min-height:2.5em}.kg-city{color:#e4d1b7;font:13px/1.3 Georgia,serif;margin:0}.kg-card .kg-buy{margin-top:auto}.kg-dialog{width:min(1000px,94vw);max-height:90dvh;padding:0;border:1px solid #d4af69;border-radius:12px;background:#2c192d;color:#fff1d9;box-shadow:0 20px 60px #0009;overflow:auto}.kg-dialog::backdrop{background:#130c17c9}.kg-dialog-head{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px;background:#352035;border-bottom:1px solid #a78654}.kg-dialog-head h2{font:600 clamp(20px,3vw,30px)/1.2 Baskerville,Georgia,serif;margin:0;color:#f2d393}.kg-detail-grid{display:grid;grid-template-columns:minmax(160px,30%) 1fr;gap:24px;padding:18px;align-items:start}.kg-detail-side{display:flex;flex-direction:column;gap:9px;position:sticky;top:80px}.kg-detail-side img{width:100%;height:min(39vh,300px);object-fit:contain}.kg-detail-copy{color:#fff1dc;line-height:1.6;min-width:0}.kg-detail-copy h2,.kg-detail-copy h3{color:#f2d393}.kg-detail-copy p{color:inherit}.kg-detail-copy .series-copy{padding:0;background:none;color:inherit}.kg-detail-copy .issue-details,.kg-detail-copy .series-promise{background:none;color:inherit;border-color:#a78654}.kg-detail-copy .series-promise{padding:10px 0}.kg-detail-copy .story-actions{display:none}.kg-detail-copy .preview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.kg-detail-copy .preview-grid img{width:100%;height:auto}.kg-detail-copy .comic-preview{padding:12px 0;background:none;color:inherit;box-shadow:none;border:0}.kg-detail-copy .preview-page{margin:0}.kg-detail-copy .preview-heading{display:block}.kg-detail-copy .preview-download{display:none}.kg-detail-copy .preview-footer{display:none}.kg-bundle{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:0 0 18px;padding:12px 16px;border:1px solid #b69158;border-radius:7px;background:#39243a}.kg-bundle strong{font:600 21px Baskerville,Georgia,serif;color:#f2d393}.kg-bundle p{margin:4px 0;color:#e6d1b7;font-size:13px}.kg-original[hidden]{display:none!important}@media(max-width:1100px){.kg-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.kg-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.komics-gallery .stories-main{padding:12px}.kg-detail-grid{grid-template-columns:1fr;gap:12px}.kg-detail-side{position:static}.kg-detail-side img{height:180px}.kg-card h2{font-size:16px}.kg-cover img{height:190px}}@media(prefers-reduced-motion:reduce){.kg-button,.kg-cover img{transition:none}}
+</style></head>
+<body class="stories-page komics-gallery">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <a class="brand" href="library.html" aria-label="The Terry Kashian Library home"><span class="brand-mark" aria-hidden="true">TK</span><span>The Terry Kashian Library</span></a>
+    <nav class="header-links" aria-label="Main navigation">
+      <a class="back-link" href="library.html">← Back to Library</a>
+      <a class="back-link" href="Contact.html">Contact</a>
+    </nav>
+  </header>
+  <main id="main-content" class="stories-main">
+    <section class="stories-intro" aria-labelledby="stories-title">
+      <p class="eyebrow">The Terry Kashian Library</p>
+      <h1 id="stories-title">Stories</h1>
+      <p>Explore Scripture through illustrated stories and conversations that keep Christ at the center.</p>
+    </section>
+    <section class="series-card" id="christmas-six-pack" aria-labelledby="six-pack-title">
+      <div class="series-layout">
+        <div aria-hidden="true" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;align-self:center">
+          <img src="kingdom-komics/issue-1-cover.jpg" alt="" style="width:100%;height:100%;object-fit:contain">
+          <img src="kingdom-komics/issue-2-cover.jpg" alt="" style="width:100%;height:100%;object-fit:contain">
+          <img src="kingdom-komics/issue-3-cover.jpg" alt="" style="width:100%;height:100%;object-fit:contain">
+          <img src="kingdom-komics/issue-4-cover.jpg" alt="" style="width:100%;height:100%;object-fit:contain">
+          <img src="kingdom-komics/issue-5-cover.jpg" alt="" style="width:100%;height:100%;object-fit:contain">
+          <img src="kingdom-komics/issue-6-cover.jpg" alt="" style="width:100%;height:100%;object-fit:contain">
+        </div>
+        <div class="series-copy">
+          <h2 id="six-pack-title">Kingdom Komics Christmas Six-Pack</h2>
+          <p>Journey from Ephesus to Laodicea as the seven assemblies hear Christ’s letters. Get all six full-color issues by Terry Kashian in one purchase, or choose an individual issue below.</p>
+          <p class="format-line">Six digital PDFs with covers · 8½ × 11 inches</p>
+          <div class="story-actions"><a class="story-button buy" href="https://payhip.com/b/4Zn2e" target="_blank" rel="noopener">Buy the Christmas Six-Pack on Payhip <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </div>
+    </section>
+    <nav class="issue-navigation" aria-label="Choose a comic issue">
+      <a href="#kingdom-komics">Issue One · The journey begins</a>
+      <a href="#issue-2">Issue Two · Smyrna and Pergamum</a>
+      <a href="#issue-3">Issue Three · Thyatira</a>
+      <a href="#issue-4">Issue Four · Philadelphia</a>
+      <a href="#issue-5">Issue Five · Sardis</a>
+      <a href="#issue-6">Issue Six · Laodicea</a>
+    </nav>
+
+    <article class="series-card" id="kingdom-komics" aria-labelledby="series-title">
+      <div class="series-layout">
+        <figure class="issue-cover">
+          <img src="kingdom-komics/issue-1-cover.jpg" width="1024" height="1536" fetchpriority="high" alt="Kingdom Komics: The Book of Revelation, Issue 1, by Terry Kashian. Cover showing the Son of Man, seven stars, seven lampstands, John, and the standing Lamb." />
+        </figure>
+        <div class="series-copy">
+          <p class="eyebrow">A continuing full-color comic series</p>
+          <h2 id="series-title">Kingdom Komics</h2>
+          <p class="series-subtitle">The Book of Revelation</p>
+          <p class="series-byline">By Terry Kashian</p>
+          <p>Written from a <strong>fulfilled (preterist) perspective</strong>, Kingdom Komics explores Revelation within its first-century historical and covenantal setting. Vivid illustrations and thoughtful conversations bring its message to life, keeping Christ, His finished work, and His people at the center.</p>
+          <div class="issue-details">
+            <h3>Issue 1 begins the journey</h3>
+            <p>Discover Revelation’s foundation, John’s vision of the glorified Christ, and His message to the assembly in Ephesus. Follow their conversations as they consider their calling to shine as a lampstand, recognize every member’s place in Christ’s Body, and return to their first and best love.</p>
+            <p class="format-line">20 full-color story pages plus cover · 21-page digital PDF</p>
+          </div>
+          <div class="story-actions">
+            <a class="story-button buy" href="https://payhip.com/b/K21Si" target="_blank" rel="noopener">Buy Issue 1 — $5 <span aria-hidden="true">&nbsp;↗</span></a>
+            <a class="story-button preview-link" href="#preview">Read the two-page preview</a>
+          </div>
+          <p class="purchase-note">Secure checkout through Payhip. Download your complete PDF after purchase. $5 includes Issue 1; future issues will be offered separately.</p>
+        </div>
+      </div>
+      <div class="series-promise">
+        <h3>A journey through the whole Book of Revelation</h3>
+        <p>This is the beginning of a continuing series planned to explore the entire Book of Revelation—from John’s opening vision of the glorified Christ to the New Jerusalem and the river of life. Future issues will continue through the remaining churches and the rest of Revelation, building toward a complete illustrated series.</p>
+      </div>
+    </article>
+
+    <section class="comic-preview" id="preview" aria-labelledby="preview-title">
+      <div class="preview-heading">
+        <div>
+          <h2 id="preview-title">Read a little of Issue 1</h2>
+          <p>Preview story pages 13 and 14. Select a page to open it full size.</p>
+        </div>
+        <a class="preview-download" href="kingdom-komics/Kingdom_Komics_Issue_1_Preview.pdf" target="_blank" rel="noopener">Open the two-page PDF ↗</a>
+      </div>
+      <div class="preview-grid">
+        <figure class="preview-page">
+          <a href="kingdom-komics/preview-page-13.jpg" target="_blank" rel="noopener" aria-label="Open story page 13, Light for the City, full size in a new tab">
+            <img src="kingdom-komics/preview-page-13.jpg" width="1024" height="1536" loading="lazy" alt="Story page 13: Light for the City. The believers discuss knowing Christ, their first love, and the light their shared life brings to the city." />
+          </a>
+          <figcaption>Page 13 · Light for the City</figcaption>
+        </figure>
+        <figure class="preview-page">
+          <a href="kingdom-komics/preview-page-14.jpg" target="_blank" rel="noopener" aria-label="Open story page 14, Those Who Say They Are Apostles, full size in a new tab">
+            <img src="kingdom-komics/preview-page-14.jpg" width="1024" height="1536" loading="lazy" alt="Story page 14: Those Who Say They Are Apostles. The believers discuss examining a teacher’s claims and recognizing deceptive authority." />
+          </a>
+          <figcaption>Page 14 · Those Who Say They Are Apostles</figcaption>
+        </figure>
+      </div>
+      <p class="preview-footer"><a class="story-button buy" href="https://payhip.com/b/K21Si" target="_blank" rel="noopener">Get the complete Issue 1 — $5 <span aria-hidden="true">&nbsp;↗</span></a></p>
+    </section>
+
+    <article class="series-card issue-separator" id="issue-2" aria-labelledby="issue-2-title">
+      <div class="series-layout">
+        <figure class="issue-cover">
+          <img src="kingdom-komics/issue-2-cover.jpg" width="1024" height="1536" loading="lazy" alt="Kingdom Komics Issue Two: The Crown and the Hidden Manna, by Terry Kashian. Christ stands above the people of Smyrna and Pergamum, with a crown and a golden jar of manna." />
+        </figure>
+        <div class="series-copy">
+          <p class="eyebrow">Kingdom Komics · Issue Two</p>
+          <h2 id="issue-2-title">The Crown and the Hidden Manna</h2>
+          <p class="series-subtitle">Smyrna and Pergamum · Revelation 2:8–17</p>
+          <p class="series-byline">By Terry Kashian</p>
+          <p>The journey through Revelation continues in two cities where allegiance to Jesus touches work, family, fellowship, and life itself.</p>
+          <div class="issue-details">
+            <h3>See Christ through the life of His people</h3>
+            <p>In Smyrna, a struggling household shares what little it has and hears the promise of the One who died and came to life. In Pergamum, believers face pressure to join pagan worship and surrender their voice to controlling teachers. Christ’s word exposes their choices and calls the whole assembly to live from His life.</p>
+            <p>The crown of life, the sword, and the hidden manna unfold through ordinary people’s conversations and choices. Written from a <strong>fulfilled (preterist) perspective</strong>, this issue invites readers to see Jesus Christ together and live in His revelation.</p>
+            <p class="format-line">20 full-color story pages + cover and reader notes · 22-page digital PDF</p>
+          </div>
+          <div class="story-actions">
+            <a class="story-button buy" href="https://payhip.com/b/5nbsY" target="_blank" rel="noopener">Buy Issue 2 <span aria-hidden="true">&nbsp;↗</span></a>
+            <a class="story-button preview-link" href="#issue-2-preview">Read the two-page preview</a>
+          </div>
+          <p class="purchase-note">Secure checkout through Payhip. Download your complete PDF after purchase. This purchase includes Issue 2; each issue is sold separately.</p>
+        </div>
+      </div>
+    </article>
+
+    <section class="comic-preview" id="issue-2-preview" aria-labelledby="issue-2-preview-title">
+      <div class="preview-heading">
+        <div>
+          <h2 id="issue-2-preview-title">Read a little of Issue Two</h2>
+          <p>Preview story pages 13 and 14. Select a page to open it full size.</p>
+        </div>
+        <a class="preview-download" href="kingdom-komics/Kingdom_Komics_Issue_2_Preview.pdf" target="_blank" rel="noopener">Open the two-page PDF ↗</a>
+      </div>
+      <div class="preview-grid">
+        <figure class="preview-page">
+          <a href="kingdom-komics/issue-2-preview-page-13.jpg" target="_blank" rel="noopener" aria-label="Open Issue Two story page 13, Who Rules Your Faith, full size in a new tab">
+            <img src="kingdom-komics/issue-2-preview-page-13.jpg" width="1024" height="1536" loading="lazy" alt="Issue Two, story page 13: Who Rules Your Faith. Hannah is silenced, and the believers confront pressure from both the city and a controlling teacher." />
+          </a>
+          <figcaption>Page 13 · Who Rules Your Faith</figcaption>
+        </figure>
+        <figure class="preview-page">
+          <a href="kingdom-komics/issue-2-preview-page-14.jpg" target="_blank" rel="noopener" aria-label="Open Issue Two story page 14, The Sword in the Road, full size in a new tab">
+            <img src="kingdom-komics/issue-2-preview-page-14.jpg" width="1024" height="1536" loading="lazy" alt="Issue Two, story page 14: The Sword in the Road. Chloe and Hannah recall Balaam and the angel’s drawn sword as the assembly considers the Lord’s warning." />
+          </a>
+          <figcaption>Page 14 · The Sword in the Road</figcaption>
+        </figure>
+      </div>
+      <p class="preview-footer"><a class="story-button buy" href="https://payhip.com/b/5nbsY" target="_blank" rel="noopener">Get the complete Issue 2 <span aria-hidden="true">&nbsp;↗</span></a></p>
+    </section>
+
+    <article class="series-card latest-issue issue-separator" id="issue-3" aria-labelledby="issue-3-title">
+      <div class="series-layout">
+        <figure class="issue-cover">
+          <img src="kingdom-komics/issue-3-cover.jpg" width="1024" height="1536" loading="lazy" alt="Kingdom Komics Issue Three: Thyatira — Guarding the Saints’ Inheritance, by Terry Kashian. Christ stands among the people and purple cloth of Thyatira, surrounded by a gold and grapevine border." />
+        </figure>
+        <div class="series-copy">
+          <p class="eyebrow">Kingdom Komics · Issue Three</p>
+          <h2 id="issue-3-title">Guarding the Saints’ Inheritance</h2>
+          <p class="series-subtitle">Thyatira · Revelation 2:18–29</p>
+          <p class="series-byline">By Terry Kashian</p>
+          <p>What happens when faithfulness to Christ threatens your livelihood—and compromise promises security?</p>
+          <div class="issue-details">
+            <h3>An inheritance worth guarding</h3>
+            <p>In Thyatira, a craftsman faces the cost of refusing an idol’s feast, while the elders confront the consequences of their silence. The account of Naboth’s vineyard brings their struggle into focus: an inheritance entrusted by God must not be surrendered for the promise of comfort or acceptance.</p>
+            <p>Christ’s searching eyes, His call to repentance, and His promises to those who overcome unfold through vivid artwork and meaningful dialogue. Presented from a <strong>fulfilled (preterist) perspective</strong>, this issue follows the saints as they learn to share one another’s burdens and guard what Christ has given them.</p>
+            <p class="format-line">21 full-color interior pages + cover · 22-page digital PDF</p>
+          </div>
+          <div class="story-actions">
+            <a class="story-button buy" href="https://payhip.com/b/KpsXb" target="_blank" rel="noopener">Buy Issue 3 <span aria-hidden="true">&nbsp;↗</span></a>
+            <a class="story-button preview-link" href="#issue-3-preview">Read the two-page preview</a>
+          </div>
+          <p class="purchase-note">Secure checkout through Payhip. Download your complete PDF after purchase. This purchase includes Issue 3; each issue is sold separately.</p>
+        </div>
+      </div>
+    </article>
+
+    <section class="comic-preview" id="issue-3-preview" aria-labelledby="issue-3-preview-title">
+      <div class="preview-heading">
+        <div>
+          <h2 id="issue-3-preview-title">Read a little of Issue Three</h2>
+          <p>Preview pages 13 and 14. Select a page to open it full size.</p>
+        </div>
+        <a class="preview-download" href="kingdom-komics/Kingdom_Komics_Issue_3_Preview.pdf" target="_blank" rel="noopener">Open the two-page PDF ↗</a>
+      </div>
+      <div class="preview-grid">
+        <figure class="preview-page">
+          <a href="kingdom-komics/issue-3-preview-page-13.jpg" target="_blank" rel="noopener" aria-label="Open Issue Three page 13 full size in a new tab">
+            <img src="kingdom-komics/issue-3-preview-page-13.jpg" width="1024" height="1536" loading="lazy" alt="Issue Three, page 13: An elder acknowledges his silence and promises to share the craftsman’s burden so his household will not go hungry." />
+          </a>
+          <figcaption>Page 13 · Sharing the burden</figcaption>
+        </figure>
+        <figure class="preview-page">
+          <a href="kingdom-komics/issue-3-preview-page-14.jpg" target="_blank" rel="noopener" aria-label="Open Issue Three page 14 full size in a new tab">
+            <img src="kingdom-komics/issue-3-preview-page-14.jpg" width="1024" height="1536" loading="lazy" alt="Issue Three, page 14: The assembly gathers to hear Christ’s letter again and confront the teaching that has led His servants into compromise." />
+          </a>
+          <figcaption>Page 14 · Hearing the letter again</figcaption>
+        </figure>
+      </div>
+      <p class="preview-footer"><a class="story-button buy" href="https://payhip.com/b/KpsXb" target="_blank" rel="noopener">Get the complete Issue 3 <span aria-hidden="true">&nbsp;↗</span></a></p>
+    </section>
+
+    <article class="series-card issue-separator" id="issue-4" aria-labelledby="issue-4-title">
+      <div class="series-layout">
+        <figure class="issue-cover"><img src="kingdom-komics/issue-4-cover.jpg" width="1024" height="1536" loading="lazy" alt="Kingdom Komics Issue Four: Philadelphia — The Key of David, by Terry Kashian. A golden key above a welcoming household and a doorway filled with light." /></figure>
+        <div class="series-copy">
+          <p class="eyebrow">Kingdom Komics · Issue Four</p>
+          <h2 id="issue-4-title">The Key of David</h2>
+          <p class="series-subtitle">Philadelphia · Revelation 3:7–13</p>
+          <p class="series-byline">By Terry Kashian</p>
+          <p>What does it mean to belong to the One who opens a door no one can shut?</p>
+          <div class="issue-details">
+            <h3>Little strength. An open door. A faithful Lord.</h3>
+            <p>Join a household in first-century Philadelphia as Christ’s letter reaches into their work, relationships, and life together. Meshullam longs for reconciliation with his brother, while his companions discover that Christ’s authority is exercised in holiness, truth, love, and faithful care.</p>
+            <p>The key of David, Joseph’s mercy toward his brothers, the promise of becoming a pillar, and the Bridegroom’s new name unfold through expressive artwork, substantial conversation, and heartfelt prayer. Written from a <strong>fulfilled (preterist) perspective</strong>, this issue invites readers to hear what the Spirit says and let Christ’s love become visible in their care for others.</p>
+            <p class="format-line">22 full-color story pages + cover · 23-page digital PDF</p>
+          </div>
+          <div class="story-actions"><a class="story-button buy" href="https://payhip.com/b/hmPLE" target="_blank" rel="noopener">Buy Issue 4 ↗</a><a class="story-button preview-link" href="#issue-4-preview">Read the two-page preview</a></div>
+          <p class="purchase-note">Secure checkout through Payhip. Download your complete PDF after purchase. Each issue is sold separately.</p>
+        </div>
+      </div>
+    </article>
+    <section class="comic-preview" id="issue-4-preview" aria-labelledby="issue-4-preview-title">
+      <div class="preview-heading"><div><h2 id="issue-4-preview-title">Read a little of Issue Four</h2><p>Preview story pages 13 and 14. Select a page to open it full size.</p></div><a class="preview-download" href="kingdom-komics/Kingdom_Komics_Issue_4_Preview.pdf" target="_blank" rel="noopener">Open the two-page PDF ↗</a></div>
+      <div class="preview-grid">
+        <figure class="preview-page"><a href="kingdom-komics/issue-4-preview-page-13.jpg" target="_blank" rel="noopener" aria-label="Open Issue Four page 13 full size"><img src="kingdom-komics/issue-4-preview-page-13.jpg" width="1024" height="1536" loading="lazy" alt="Joseph hears his brothers’ changed hearts, and Judah offers to remain in Benjamin’s place." /></a><figcaption>Page 13 · Hearts beginning to speak</figcaption></figure>
+        <figure class="preview-page"><a href="kingdom-komics/issue-4-preview-page-14.jpg" target="_blank" rel="noopener" aria-label="Open Issue Four page 14 full size"><img src="kingdom-komics/issue-4-preview-page-14.jpg" width="1024" height="1536" loading="lazy" alt="Joseph welcomes his brothers; Meshullam considers how to receive his own brother with love." /></a><figcaption>Page 14 · Recognition met with kindness</figcaption></figure>
+      </div>
+    </section>
+
+    <article class="series-card issue-separator" id="issue-5" aria-labelledby="issue-5-title">
+      <div class="series-layout">
+        <figure class="issue-cover"><img src="kingdom-komics/issue-5-cover.jpg" width="1024" height="1536" loading="lazy" alt="Kingdom Komics Issue Five: Sardis — Awake and Keep Watch, by Terry Kashian. The radiant Christ holds seven stars above Sardis and a sleeping watchman." /></figure>
+        <div class="series-copy">
+          <p class="eyebrow">Kingdom Komics · Issue Five</p>
+          <h2 id="issue-5-title">Awake and Keep Watch</h2>
+          <p class="series-subtitle">Sardis · Revelation 3:1–6</p>
+          <p class="series-byline">By Terry Kashian</p>
+          <p>They had a reputation for being alive—but Jesus saw what their city could not.</p>
+          <div class="issue-details">
+            <h3>A faith that makes a difference</h3>
+            <p>In prosperous Sardis, an assembly has grown comfortable keeping its faith quiet. When Christ’s letter arrives, Menandros and his companions must face what their silence has cost—and what it means to receive His Spirit and make a difference in the lives around them.</p>
+            <p>Follow their journey from compromise to repentance, from fear to courage, and from hearing Christ’s words to living them. Written from a <strong>fulfilled (preterist) perspective</strong>, this issue explores unfinished works, unstained garments, and Christ’s promise to confess His people before the Father. Scripture passages feature The Kingdom Bible (TKB).</p>
+            <p class="format-line">25 full-color story pages + cover · 26-page digital PDF</p>
+          </div>
+          <div class="story-actions"><a class="story-button buy" href="https://payhip.com/b/vcb1R" target="_blank" rel="noopener">Buy Issue 5 ↗</a></div>
+          <p class="purchase-note">Secure checkout through Payhip. Download your complete PDF after purchase. Each issue is sold separately.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="series-card issue-separator" id="issue-6" aria-labelledby="issue-6-title">
+      <div class="series-layout">
+        <figure class="issue-cover"><img src="kingdom-komics/issue-6-cover.jpg" width="850" height="1101" loading="lazy" alt="Christ knocks at a wooden door as the Laodicean mason reaches for the latch." /></figure>
+        <div class="series-copy">
+          <p class="eyebrow">Kingdom Komics · Issue Six</p>
+          <h2 id="issue-6-title">I Stand at the Door and Knock</h2>
+          <p class="series-subtitle">Laodicea · Revelation 3:14–22</p>
+          <p class="series-byline">By Terry Kashian</p>
+          <p>When an earthquake brought Laodicea down, a mason helped raise its walls again. He can still point to stones he laid with his own hands.</p>
+          <div class="issue-details">
+            <p>Then a messenger brings a letter from Jesus Christ. With Issachar the scribe beside him, the mason hears what the Lord offers a city proud of its wealth. By the next morning he sees a neighbor he would have passed by yesterday.</p>
+            <p class="format-line">24 full-color story pages · Digital PDF · Scripture from The Kingdom Bible</p>
+          </div>
+          <div class="story-actions"><a class="story-button buy" href="https://payhip.com/b/dYZqK" target="_blank" rel="noopener">Buy Issue 6 ↗</a></div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 The Terry Kashian Library</p>
+    <a class="footer-bandcamp" href="library.html">Return to the Library →</a>
+  </footer>
+<script>
+(()=>{
+ const main=document.querySelector('.stories-main'), intro=main.querySelector('.stories-intro');
+ const ids=['kingdom-komics','issue-2','issue-3','issue-4','issue-5','issue-6'];
+ const cities=['Ephesus','Smyrna and Pergamum','Thyatira','Philadelphia','Sardis','Laodicea'];
+ const originals=ids.map(id=>document.getElementById(id));
+ const bundle=document.getElementById('christmas-six-pack');
+ if(originals.some(x=>!x||!x.querySelector('.issue-cover img')||!x.querySelector('.series-copy')||!x.querySelector('.story-button.buy'))||!bundle||!bundle.querySelector('.story-button.buy'))return;
+ function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;}
+ function link(source,label,cls='kg-button'){const a=el('a',cls,label||source.textContent.trim());a.href=source.getAttribute('href');if(source.target){a.target=source.target;a.rel='noopener';}return a;}
+ const title=intro.querySelector('h1');title.textContent='Kingdom Komics';
+ const toolbar=el('nav','kg-toolbar');toolbar.setAttribute('aria-label','Collection navigation');const back=el('a','kg-button','← Return to Library Directory');back.href='library.html';const original=el('a','kg-button','Full series and previews');original.href='stories.html';toolbar.append(back,original);
+ const bundleBar=el('section','kg-bundle');const bundleText=el('div');bundleText.append(el('strong','','Kingdom Komics Christmas Six-Pack'),el('p','','All six full-color issues · Digital PDFs'));bundleBar.append(bundleText,link(bundle.querySelector('.story-button.buy'),'Buy the Six-Pack on Payhip','kg-button kg-buy'));
+ const grid=el('section','kg-grid');grid.setAttribute('aria-label','Six Kingdom Komics issues');
+ const dialog=el('dialog','kg-dialog');dialog.setAttribute('aria-labelledby','kg-detail-title');const head=el('header','kg-dialog-head');const heading=el('h2');heading.id='kg-detail-title';const close=el('button','kg-button','Close');close.type='button';head.append(heading,close);const content=el('div','kg-detail-grid');dialog.append(head,content);document.body.append(dialog);
+ let opener=null;close.addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{if(opener)opener.focus()});
+ originals.forEach((article,i)=>{
+  const image=article.querySelector('.issue-cover img'),copy=article.querySelector('.series-copy'),purchase=article.querySelector('.story-button.buy');
+  const previewLink=article.querySelector('.story-button.preview-link');const preview=previewLink?document.getElementById(previewLink.getAttribute('href').slice(1)):null;const pdf=preview&&preview.querySelector('.preview-download');
+  const name=i===0?'The Book of Revelation':copy.querySelector('h2').textContent.trim();
+  const card=el('article','kg-card'),cover=el('button','kg-cover');cover.type='button';cover.setAttribute('aria-label','Explore Issue '+(i+1)+': '+name);cover.append(image.cloneNode(true));
+  card.append(cover,el('p','kg-city','Issue '+(i+1)+' · '+cities[i]),el('h2','',name),link(purchase,purchase.textContent.trim(),'kg-button kg-buy'));
+  if(pdf)card.append(link(pdf,'Read preview PDF'));else card.append(el('p','kg-city','Preview not yet available'));
+  cover.addEventListener('click',()=>{
+   opener=cover;heading.textContent='Issue '+(i+1)+' — '+name;content.replaceChildren();const side=el('div','kg-detail-side'),details=el('div','kg-detail-copy');side.append(image.cloneNode(true),link(purchase,purchase.textContent.trim(),'kg-button kg-buy'));if(pdf)side.append(link(pdf,'Read preview PDF'));
+   const clone=copy.cloneNode(true);clone.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));clone.querySelectorAll('.story-actions').forEach(n=>n.remove());details.append(clone);
+   const promise=article.querySelector('.series-promise');if(promise)details.append(promise.cloneNode(true));
+   if(preview){const p=preview.cloneNode(true);p.removeAttribute('id');p.removeAttribute('aria-labelledby');p.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));details.append(p);}
+   content.append(side,details);dialog.showModal();dialog.scrollTop=0;close.focus();
+  });grid.append(card);
+ });
+ // Only hide the old long layout after successful construction; its original page remains accessible.
+ [...main.children].filter(n=>n!==intro).forEach(n=>{n.classList.add('kg-original');n.hidden=true;});
+ main.append(toolbar,bundleBar,grid);
+})();
+</script></body>
+</html>

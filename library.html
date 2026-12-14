@@ -1,90 +1,32 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Terry Kashian Library</title>
+<style>
+:root{color-scheme:dark;--gold:#f3d68e;--ivory:#fff6e4;--plum:#2b142e}*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--ivory);font-family:Georgia,'Times New Roman',serif;background:#261628}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid #fff0bd;outline-offset:5px} .scene{min-height:100vh;display:flex;flex-direction:column;position:relative;isolation:isolate;background:linear-gradient(180deg,rgba(20,10,21,.19),rgba(20,10,21,.10) 28%,rgba(20,10,21,.26) 65%,rgba(20,10,21,.64)),url('library-hero-clean.png') center top/cover no-repeat} .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px clamp(16px,5vw,72px);background:linear-gradient(180deg,#1b0d23a0,transparent);font:13px/1.4 Arial,sans-serif;color:#fff0cf}.top a{padding:9px 12px;border:1px solid #d8b46b80;border-radius:3px;background:#24122588}.top a:hover{background:#42203b}.content{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:clamp(24px,5vh,64px) 20px 30px;text-align:center}.heading{width:min(1250px,100%);margin:auto auto 0;text-shadow:0 2px 8px #180d15,0 1px 2px #180d15}.heading h1{font-family:'Baskerville','Palatino Linotype',Palatino,Georgia,serif;font-size:clamp(36px,5.6vw,88px);font-weight:500;line-height:1.03;letter-spacing:-.025em;margin:0 0 13px;color:#f6d38a}.heading .front{font-family:Baskerville,Palatino,Georgia,serif;font-size:clamp(22px,2.8vw,45px);color:#ffe19a;margin:0 0 16px}.ministry{font-size:clamp(19px,1.9vw,29px);font-style:italic;word-spacing:.18em;margin:0 0 24px}.flourish{color:var(--gold);font-style:normal;padding:0 .5em}.welcome{font-size:clamp(21px,2.1vw,32px);margin:0 0 5px}.invitation{font-size:clamp(15px,1.25vw,19px);margin:0;color:#fff3df}.directory{width:min(960px,100%);padding:20px 12px 12px;margin:clamp(24px,5vh,52px) auto auto}.section-label{display:flex;align-items:center;justify-content:center;gap:16px;color:#ffe4a4;font:11px/1.5 Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;text-shadow:0 1px 5px #000;margin:0 0 17px}.section-label:before,.section-label:after{content:'';height:1px;width:64px;background:linear-gradient(90deg,transparent,#ddbc76)}.section-label:after{transform:rotate(180deg)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 20px}.door{position:relative;min-height:76px;display:flex;align-items:center;justify-content:flex-start;gap:14px;text-align:left;padding:13px 18px;color:#f5d58e;border:1px solid #d4af69;border-radius:5px;background:linear-gradient(135deg,rgba(64,31,58,.97),rgba(36,16,39,.97));box-shadow:0 6px 16px #10081099;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}.door svg{width:26px;height:26px;flex:0 0 26px}.label{min-width:0;display:flex;flex-direction:column;gap:5px}.name{font:600 19px/1.2 Baskerville,'Palatino Linotype',Palatino,Georgia,serif;letter-spacing:.015em}.sub{font:12px/1.3 Arial,sans-serif;color:#e6d8c8}.door:not(.inactive):hover,.door:not(.inactive):focus-visible{transform:translateY(-3px);box-shadow:0 8px 23px #100810b0,0 0 17px #d9a95055;border-color:#f4d99b}.door:not(.inactive):after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 25%,#ffe2a51a 50%,transparent 75%);transform:translateX(-110%);transition:transform .75s ease}.door:not(.inactive):hover:after{transform:translateX(110%)}.inactive{cursor:default}.music{position:relative;min-width:0}.music summary{cursor:pointer;list-style:none}.music summary::-webkit-details-marker{display:none}.music summary:before{content:'▾';position:absolute;right:13px;top:calc(50% - 9px);font:14px Arial}.music summary{padding-right:28px}.music-links{position:absolute;z-index:2;top:calc(100% + 5px);left:0;right:0;display:flex;gap:8px;padding:10px;background:#2b142e;border:1px solid #d4af69;border-radius:5px;box-shadow:0 8px 24px #100810aa}.music:not([open]) .music-links{display:none}.music-links a{flex:1;text-align:center;padding:9px 5px;border:1px solid #d4af6980;border-radius:3px;color:var(--gold)}.music-links a:hover{background:#58314e}.footer{display:flex;justify-content:center;gap:12px 20px;flex-wrap:wrap;text-align:center;color:#e4d4be;font:12px/1.5 Arial,sans-serif;padding:20px 16px;background:linear-gradient(transparent,#150b1b8f)}.footer a{color:var(--gold)}@media(max-width:790px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.directory{max-width:640px}.content{padding-top:32px}.scene{background-position:center top}.name{font-size:19px}}@media(max-width:450px){.grid{grid-template-columns:1fr;gap:10px}.directory{max-width:320px;margin-top:22px;padding:10px 0}.door{min-height:65px}.top{font-size:12px}.ministry{margin-bottom:18px}.scene{background-size:cover}.music-links{position:static;margin-top:5px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}.door:hover{transform:none!important}.door:after{display:none!important}}
 
-  <meta
-    name="description"
-    content="The Terry Kashian Library — songs, stories, audiobooks, books, teachings, and multilingual works."
-  />
-
-  <title>The Terry Kashian Library</title>
-
-  <link rel="stylesheet" href="styles.css" />
-  <script src="script.js" defer></script>
-  <style>
-    .library-header-nav { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; }
-    .contact-nav-link { display: inline-flex; align-items: center; min-height: 44px; padding: .6rem 1rem; border: 1px solid #d4af55; border-radius: 999px; background: #681f32; color: #fffaf0; font-size: .9rem; font-weight: 700; text-decoration: none; }
-    .contact-nav-link:hover { background: #842b43; }
-    .contact-footer-link { color: #681f32; font-family: Arial, Helvetica, sans-serif; font-weight: 700; text-underline-offset: .2em; }
-    @media (max-width: 760px) {
-      .site-header { flex-wrap: wrap; gap: 1rem; padding-block: 1rem; }
-      .site-header .brand { flex-shrink: 1; white-space: normal; }
-      .library-header-nav { width: 100%; justify-content: space-between; }
-    }
-  </style>
-</head>
-
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="The Terry Kashian Library home">
-      <span class="brand-mark" aria-hidden="true">TK</span>
-      <span>The Terry Kashian Library</span>
-    </a>
-
-    <nav class="library-header-nav" aria-label="Main navigation">
-      <a class="back-link" href="index.html">
-        <span aria-hidden="true">←</span> Back to Entrance
-      </a>
-      <a class="contact-nav-link" href="Contact.html">Contact Me</a>
-    </nav>
-  </header>
-
-  <main id="main-content">
-    <section class="library-intro" id="top" aria-labelledby="hero-title">
-      <h1 id="hero-title">The Terry Kashian Library</h1>
-      <p class="subtitle">The Front Door to Explore</p>
-      <p class="hero-ministry">A Ministry of Christ</p>
-      <p class="hero-welcome">Welcome I'm glad you're here</p>
-      <p class="hero-invitation">Come Experience Christ Through Song Story and Scripture</p>
-      <p class="intro">This library is a growing collection of songs albums audiobooks books and stories created to proclaim the beauty of Christ His finished work and the life of His Kingdom My hope is that every visit encourages you to know Him more deeply and to see Him more clearly</p>
-    </section>
-
-    <section class="library" id="library-categories" aria-labelledby="library-title">
-      <div class="section-heading">
-        <div><p class="eyebrow">Begin Your Journey</p><h2 id="library-title">Where would you like to start your journey?</h2></div>
-        <p>Choose a category below and begin exploring songs, albums, audiobooks, books, stories, and more.</p>
-      </div>
-
-      <div class="category-grid">
-        <a class="category-card" href="#songs-catalog" data-category="Songs &amp; Tracks" data-catalog-view="songs"><span class="category-icon icon-burgundy" aria-hidden="true">♪</span><span class="catalog-count" data-count-type="song">Songs</span><h3>Songs &amp; Tracks</h3><p>Discover individual songs and musical reflections from the growing catalog.</p><span class="card-action">Browse songs <span aria-hidden="true">→</span></span></a>
-        <a class="category-card" href="#songs-catalog" data-category="Albums" data-catalog-view="albums"><span class="category-icon icon-blue" aria-hidden="true">◎</span><span class="catalog-count" data-count-type="album">Albums</span><h3>Albums</h3><p>Experience complete collections shaped around a shared theme or season.</p><span class="card-action">Browse albums <span aria-hidden="true">→</span></span></a>
-        <a class="category-card" href="#songs-catalog" data-category="Audiobooks" data-catalog-view="audiobooks"><span class="category-icon icon-gold" aria-hidden="true">▥</span><span class="catalog-count" data-count-type="audiobook">Audiobooks</span><h3>Audiobooks</h3><p>Listen to longer narrated works created for thoughtful, unhurried moments.</p><span class="card-action">Browse audiobooks <span aria-hidden="true">→</span></span></a>
-
-        <a class="category-card" href="books.html" data-category="Books"><span class="category-icon icon-blue" aria-hidden="true">▤</span><h3>Books</h3><p>Explore interactive digital books including <em>The Blueprint</em>, <em>The Misunderstood Assembly</em>, and <em>Empowered for Purpose</em>.</p><span class="card-action">Browse books <span aria-hidden="true">→</span></span></a>
-
-        <a class="category-card" href="stories.html"><span class="category-icon icon-gold" aria-hidden="true">✦</span><h3>Stories</h3><p>Discover Kingdom Komics, a continuing illustrated journey through Revelation from a fulfilled perspective.</p><span class="card-action">Explore stories <span aria-hidden="true">→</span></span></a>
-        <a class="category-card" href="#catalog-status" data-category="Languages"><span class="category-icon icon-burgundy" aria-hidden="true">文</span><span class="coming-soon">Coming Soon</span><h3>Languages</h3><p>Find multilingual works that carry music and meaning across cultures.</p><span class="card-action">Explore category <span aria-hidden="true">→</span></span></a>
-        <a class="category-card" href="#catalog-status" data-category="New Releases"><span class="category-icon icon-blue" aria-hidden="true">✺</span><span class="coming-soon">Coming Soon</span><h3>New Releases</h3><p>See the newest additions to the Terry Kashian Library in one place.</p><span class="card-action">Explore category <span aria-hidden="true">→</span></span></a>
-      </div>
-
-      <div class="catalog-status" id="catalog-status" tabindex="-1" aria-live="polite"><span class="status-symbol" aria-hidden="true">✦</span><div><h2 id="status-title">The collection is being prepared</h2><p id="status-message">Additional catalog entries are coming soon. In the meantime, visit Bandcamp to hear Terry Kashian's available work.</p></div></div>
-    </section>
-
-    <section class="songs-catalog is-hidden" id="songs-catalog" aria-labelledby="songs-title">
-      <button class="return-link" id="return-to-categories" type="button"><span aria-hidden="true">←</span> All categories</button>
-      <div class="songs-heading"><div><p class="eyebrow">Songs &amp; Tracks</p><h2 id="songs-title">Songs for the journey</h2></div><p class="song-total" id="song-total" aria-live="polite">Loading songs…</p></div>
-      <div class="song-search"><label for="song-search-input">Search songs</label><input id="song-search-input" type="search" placeholder="Search titles and descriptions" autocomplete="off" /></div>
-      <fieldset class="language-filters"><legend>Filter by language</legend><div class="language-filter-buttons"><button type="button" data-language-filter="all" aria-pressed="true">All Languages</button><button type="button" data-language-filter="English" aria-pressed="false">English</button><button type="button" data-language-filter="Armenian" aria-pressed="false">Armenian</button><button type="button" data-language-filter="Spanish" aria-pressed="false">Spanish</button><button type="button" data-language-filter="Chinese" aria-pressed="false">Chinese</button><button type="button" data-language-filter="Urdu" aria-pressed="false">Urdu</button><button type="button" data-language-filter="Arabic" aria-pressed="false">Arabic — العربية</button><button type="button" data-language-filter="Tagalog" aria-pressed="false">Tagalog</button><button type="button" data-language-filter="Bahasa Indonesia" aria-pressed="false">Bahasa Indonesia</button></div></fieldset>
-      <p class="catalog-feedback" id="catalog-feedback" aria-live="polite">Loading the song catalog…</p>
-      <div class="song-grid" id="song-grid"></div>
-      <div class="show-more-wrap"><button class="show-more is-hidden" id="show-more" type="button">Show More</button></div>
-    </section>
-  </main>
-
-  <footer class="site-footer"><p>© <span id="current-year">2026</span> The Terry Kashian Library</p><a class="footer-bandcamp" href="https://terrykash.bandcamp.com" target="_blank" rel="noopener">Visit Terry Kashian on Bandcamp <span aria-hidden="true">↗</span></a><a class="contact-footer-link" href="Contact.html">Contact Me</a></footer>
-</body>
-</html>
+/* V4: Living Gold Shimmer — the approved reference, implemented as real accessible links. */
+@property --orbit { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+.scene{background-image:linear-gradient(180deg,rgba(20,10,21,.39),rgba(20,10,21,.23) 37%,rgba(20,10,21,.31) 72%,rgba(20,10,21,.58)),url('library-hero-clean.png');background-position:center top;background-size:cover}
+.content{padding:clamp(15px,3vh,38px) 20px 16px;justify-content:center}
+.heading{margin:auto auto 0;text-shadow:none}
+.heading h1{font-family:'Cormorant Garamond',Baskerville,Georgia,serif;font-size:clamp(34px,5.9vw,96px);font-weight:600;line-height:1.02;color:#e9c575;background:linear-gradient(180deg,#fff0b3 0%,#efce73 28%,#a76556 65%,#5a1f2d 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-text-stroke:.45px #e4c98b88;filter:drop-shadow(0 2px 2px #1d0c11c7) drop-shadow(0 6px 12px #0007);margin-bottom:clamp(12px,2vh,23px)}
+.heading .front{font-family:'Cormorant Garamond',Baskerville,Georgia,serif;letter-spacing:.055em;font-weight:600;text-shadow:0 2px 6px #321a0e,0 4px 12px #0009;margin-bottom:12px}
+.ministry,.welcome,.invitation{text-shadow:0 2px 5px #100811,0 3px 12px #0009}.ministry{margin-bottom:15px}.welcome{margin-bottom:4px}
+.directory{width:min(1000px,100%);padding:0;margin:clamp(18px,3.6vh,38px) auto auto}
+.section-label{margin-bottom:11px}
+.living-frame{position:relative;border-radius:16px;padding:2px;isolation:isolate;--orbit:0deg;background:conic-gradient(from var(--orbit),#826032 0%,#b28c4f 20%,#f9e4aa 29%,#fff8dc 32%,#d4a55c 35%,#826032 46%,#98733f 70%,#ecd49b 79%,#a47b3e 83%,#826032 100%);animation:gold-orbit 7s linear infinite;box-shadow:0 0 20px #d8a75c40,0 8px 28px #10081180}
+@keyframes gold-orbit{to{--orbit:360deg}}
+.frame-interior{border-radius:14px;background:radial-gradient(ellipse at top,#362033f5,#211321f7);padding:clamp(12px,2vw,24px)}
+.grid{gap:clamp(10px,1.6vw,20px);grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.door{width:100%;min-height:106px;height:100%;display:flex;justify-content:center;align-items:center;text-align:center;padding:12px 9px;border:1px solid #73576b;border-radius:10px;background:linear-gradient(145deg,#39253b,#241626);box-shadow:inset 0 0 0 2px #8c74812b,0 5px 12px #10081080;color:#e8c57d}
+.door::before{content:'';position:absolute;inset:5px;border:1px solid #b58b4d;border-radius:6px;pointer-events:none}
+.label{gap:0;align-items:center;width:100%}
+.name{font:600 clamp(17px,2.05vw,29px)/1.12 'Cormorant Garamond',Baskerville,'Palatino Linotype',Palatino,Georgia,serif;letter-spacing:.005em;white-space:normal}
+.sub{font:400 clamp(12px,1.25vw,16px)/1.25 Baskerville,Palatino,Georgia,serif;color:#e9d9bf;letter-spacing:.015em}
+.sub::before{content:'━━━━ ◆ ━━━━';display:block;color:#d5ae63;font:10px/1.4 Georgia,serif;letter-spacing:-.06em;margin:4px 0 3px}
+.music summary{padding:12px 9px;height:100%;min-height:106px}.music summary::before{content:'';position:absolute;inset:5px;top:5px;right:5px;border:1px solid #b58b4d;border-radius:6px;pointer-events:none}.music-links{top:calc(100% + 5px)}
+.door:not(.inactive):hover,.door:not(.inactive):focus-visible{transform:translateY(-2px);border-color:#f4d99b;box-shadow:0 6px 18px #0009,0 0 14px #e7c17060}
+.footer{padding:10px 16px}.top{padding-block:10px}
+@media(max-width:790px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.name{font-size:22px}.directory{max-width:640px}.door,.music summary{min-height:98px}.content{padding-top:20px}}
+@media(max-width:450px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.directory{max-width:100%;margin-top:18px}.frame-interior{padding:9px}.door,.music summary{min-height:90px;padding:10px 6px}.name{font-size:17px}.sub{font-size:12px}.music-links{position:static;margin-top:5px}.heading h1{font-size:clamp(30px,9vw,40px)}.heading .front{font-size:22px}.content{padding-inline:12px}.ministry{font-size:19px}.welcome{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.living-frame{animation:none}}
+</style></head><body><div class="scene"><nav class="top" aria-label="Main navigation"><a href="index.html">← Back to Entrance</a><a href="Contact.html">Contact Me</a></nav><main class="content"><header class="heading"><h1>The Terry Kashian Library</h1><p class="front">The Front Door to Explore</p><p class="ministry"><span class="flourish" aria-hidden="true">❧</span>A Ministry of Christ<span class="flourish" aria-hidden="true">☙</span></p><p class="welcome">Welcome I'm glad you're here</p><p class="invitation">Come Experience Christ Through Song Story and Scripture</p></header><section class="directory" aria-label="Library departments"><p class="section-label">Explore the Library</p><div class="living-frame"><div class="frame-interior"><div class="grid"><a class="door" href="print-books.html"><span class="label"><span class="name">Print Books</span><span class="sub">Printed editions</span></span></a><a class="door" href="digital-books.html"><span class="label"><span class="name">Digital Books</span><span class="sub">Read and explore</span></span></a><a class="door" href="audio-gallery.html#audiobooks-catalog"><span class="label"><span class="name">Audiobooks</span><span class="sub">Narrated works</span></span></a><details class="music"><summary class="door"><span class="label"><span class="name">Music</span><span class="sub">Songs and albums</span></span></summary><div class="music-links"><a href="songs-gallery.html#songs-catalog">Songs</a><a href="albums-gallery.html#albums-catalog">Albums</a></div></details><a class="door" href="komics-gallery.html"><span class="label"><span class="name">Kingdom Komics</span><span class="sub">Illustrated stories</span></span></a><a class="door" href="video-library.html"><span class="label"><span class="name">Video Library</span><span class="sub">Visual storytelling · Coming soon</span></span></a></div></div></div></section></main><footer class="footer"><span>© 2026 The Terry Kashian Library</span><a href="https://terrykash.bandcamp.com">Visit Terry Kashian on Bandcamp ↗</a></footer></div></body></html>
