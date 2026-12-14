@@ -198,7 +198,7 @@
     }
 
     activeType = type;
-    activeLanguage = "all";
+    activeLanguage = type === "audiobook" ? "all" : "English";
     visibleCount = PAGE_SIZE;
 
     if (searchInput) {
@@ -208,7 +208,7 @@
     languageFilterButtons.forEach(function (button) {
       button.setAttribute(
         "aria-pressed",
-        String(button.getAttribute("data-language-filter") === "all")
+        String(button.getAttribute("data-language-filter") === activeLanguage)
       );
     });
 

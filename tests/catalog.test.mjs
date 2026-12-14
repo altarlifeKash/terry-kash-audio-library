@@ -100,3 +100,9 @@ test("validation rejects duplicate ids and normalized URLs", () => {
   assert.ok(errors.some((error) => error.includes("Duplicate release id")));
   assert.ok(errors.some((error) => error.includes("Duplicate Bandcamp URL")));
 });
+
+test("detects Arabic and Farsi releases", () => {
+  assert.equal(detectLanguage({title: "اللَّهُ نَفْسُهُ سَيُدَبِّرُ God Himself Will Provide"}), "Arabic");
+  assert.equal(detectLanguage({title: "خودِ خدا"}), "Farsi");
+  assert.equal(detectLanguage({title: "Example", description: "Persian (Farsi) version"}), "Farsi");
+});

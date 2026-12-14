@@ -34,6 +34,11 @@ export function classifyType({ title, url, keywords = [] }) {
 
 export function detectLanguage({ title = "", description = "", lyrics = "" }) {
   const heading = String(title);
+  const languageText = `${title}\n${description}`.toLowerCase();
+  if (/\b(farsi|persian)\b/u.test(languageText) || heading.includes("خودِ خدا")) return "Farsi";
+  if (/\barabic\b/u.test(languageText) || heading.includes("God Himself Will Provide") && /[\u0600-\u06ff]/u.test(heading)) return "Arabic";
+  if (/\burdu\b/u.test(languageText)) return "Urdu";
+
   const body = `${description}\n${lyrics}`.slice(0, 12000);
   const samples = [heading, body];
   const scriptRules = [
