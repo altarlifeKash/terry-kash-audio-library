@@ -3135,6 +3135,30 @@
       "reviewFlags": [
         "description"
       ]
+    },
+    {
+      "id": "a-wonder-to-one",
+      "title": "A Wonder To One",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-12-14",
+      "description": "Beauty without bondage. Freedom with wisdom.",
+      "artwork": "https://f4.bcbits.com/img/a1666095083_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/a-wonder-to-one",
+      "featured": false,
+      "reviewFlags": []
+    },
+    {
+      "id": "you-are-priceless",
+      "title": "You Are Priceless",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-12-14",
+      "description": "Beauty without bondage. Freedom with wisdom.",
+      "artwork": "https://f4.bcbits.com/img/a0335189736_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/you-are-priceless",
+      "featured": false,
+      "reviewFlags": []
     }
   ]
 }

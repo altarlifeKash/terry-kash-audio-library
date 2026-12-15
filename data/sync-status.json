@@ -1,8 +1,17 @@
 {
-  "lastSync": "2026-12-14T07:02:20.397Z",
-  "catalogReleaseCount": 251,
-  "libraryReleaseCount": 252,
-  "newReleaseCount": 0,
-  "imported": [],
+  "lastSync": "2026-12-15T14:10:08.674Z",
+  "catalogReleaseCount": 253,
+  "libraryReleaseCount": 254,
+  "newReleaseCount": 2,
+  "imported": [
+    {
+      "title": "A Wonder To One",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/a-wonder-to-one"
+    },
+    {
+      "title": "You Are Priceless",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/you-are-priceless"
+    }
+  ],
   "outcome": "success"
 }
