@@ -3171,6 +3171,18 @@
       "bandcampUrl": "https://terrykash.bandcamp.com/track/josephus-the-warning-before-the-fall-book-vi-chapter-53",
       "featured": false,
       "reviewFlags": []
+    },
+    {
+      "id": "consummation",
+      "title": "Consummation",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-12-19",
+      "description": "What if the waiting is finally over?",
+      "artwork": "https://f4.bcbits.com/img/a1480441070_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/consummation",
+      "featured": false,
+      "reviewFlags": []
     }
   ]
 }
