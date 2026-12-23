@@ -3183,6 +3183,42 @@
       "bandcampUrl": "https://terrykash.bandcamp.com/track/consummation",
       "featured": false,
       "reviewFlags": []
+    },
+    {
+      "id": "he-himself-is-our-everything",
+      "title": "HE HIMSELF IS OUR EVERYTHING",
+      "type": "song",
+      "language": "Farsi",
+      "releaseDate": "2026-12-23",
+      "description": "**او خود همه‌چیزِ ماست**",
+      "artwork": "https://f4.bcbits.com/img/a1181415917_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/he-himself-is-our-everything",
+      "featured": false,
+      "reviewFlags": []
+    },
+    {
+      "id": "even-there",
+      "title": "\"EVEN THERE\"",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-12-23",
+      "description": "Even There — Terry Kashian",
+      "artwork": "https://f4.bcbits.com/img/a0203067485_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/even-there",
+      "featured": false,
+      "reviewFlags": []
+    },
+    {
+      "id": "come",
+      "title": "COME",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-12-23",
+      "description": "\"Come\"",
+      "artwork": "https://f4.bcbits.com/img/a0833462397_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/come",
+      "featured": false,
+      "reviewFlags": []
     }
   ]
 }
