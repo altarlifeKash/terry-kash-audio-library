@@ -3219,6 +3219,18 @@
       "bandcampUrl": "https://terrykash.bandcamp.com/track/come",
       "featured": false,
       "reviewFlags": []
+    },
+    {
+      "id": "ring-it-sing-it",
+      "title": "RING IT! SING IT!",
+      "type": "song",
+      "language": "English",
+      "releaseDate": "2026-12-24",
+      "description": "Ring It! Sing It! — A Christmas Celebration",
+      "artwork": "https://f4.bcbits.com/img/a4054901484_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/ring-it-sing-it",
+      "featured": false,
+      "reviewFlags": []
     }
   ]
 }

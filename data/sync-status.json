@@ -1,20 +1,12 @@
 {
-  "lastSync": "2026-12-23T21:56:02.165Z",
-  "catalogReleaseCount": 258,
-  "libraryReleaseCount": 259,
-  "newReleaseCount": 3,
+  "lastSync": "2026-12-24T21:58:23.328Z",
+  "catalogReleaseCount": 259,
+  "libraryReleaseCount": 260,
+  "newReleaseCount": 1,
   "imported": [
     {
-      "title": "HE HIMSELF IS OUR EVERYTHING",
-      "bandcampUrl": "https://terrykash.bandcamp.com/track/he-himself-is-our-everything"
-    },
-    {
-      "title": "\"EVEN THERE\"",
-      "bandcampUrl": "https://terrykash.bandcamp.com/track/even-there"
-    },
-    {
-      "title": "COME",
-      "bandcampUrl": "https://terrykash.bandcamp.com/track/come"
+      "title": "RING IT! SING IT!",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/ring-it-sing-it"
     }
   ],
   "outcome": "success"
