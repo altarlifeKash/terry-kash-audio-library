@@ -3243,6 +3243,18 @@
       "bandcampUrl": "https://terrykash.bandcamp.com/track/unshakeable",
       "featured": false,
       "reviewFlags": []
+    },
+    {
+      "id": "farsi",
+      "title": "همه در همه — Farsi",
+      "type": "song",
+      "language": "Farsi",
+      "releaseDate": "2026-12-25",
+      "description": "همه در همه — All in All**",
+      "artwork": "https://f4.bcbits.com/img/a3540825347_10.jpg",
+      "bandcampUrl": "https://terrykash.bandcamp.com/track/farsi",
+      "featured": false,
+      "reviewFlags": []
     }
   ]
 }
